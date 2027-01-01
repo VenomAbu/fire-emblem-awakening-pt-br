@@ -10,7 +10,7 @@ Você precisa da sua própria cópia do jogo, na **versão americana (USA)**. O 
 
 1. Baixe o `.zip` em [Releases](https://github.com/VenomAbu/fire-emblem-awakening-pt-br/releases) e extraia.
 2. **Azahar (emulador):** copie a pasta `00040000000A0500` para `%APPDATA%\Azahar\load\mods\`.
-3. **Nintendo 3DS com Luma3DS (ainda não testado):** copie a pasta `romfs` e o arquivo `code.ips` (que está em `exefs`) para `luma/titles/00040000000A0500/` no cartão SD. Depois ative **Enable game patching**, ligando o console com **Select** pressionado.
+3. **Nintendo 3DS com Luma3DS:** copie a pasta `romfs` e o arquivo `code.ips` (que está em `exefs`) para `luma/titles/00040000000A0500/` no cartão SD. Depois ative **Enable game patching**, ligando o console com **Select** pressionado.
 
 Para remover, apague a pasta `00040000000A0500` que você copiou.
 
