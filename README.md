@@ -16,7 +16,7 @@ Para remover, apague a pasta `00040000000A0500` que você copiou.
 
 ## Equipe
 
-- **Líder de equipe e revisor:** Abu
+- **Líder de equipe e revisor:** Abu (Eu)
 - **Designers:** BrunoDzn, Vicsawa
 - **Tradutores:** Abu, Biscoiteiro, Diosuke, Kessler, Soul, Elfanyx, BrunoDzn, Paulo M
 - **Agradecimentos especiais:** Shokai, Jin Yushiyuu, ShooterHunter
